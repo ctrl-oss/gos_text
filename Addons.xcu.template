@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry"
+                     xmlns:xs="http://www.w3.org/2001/XMLSchema"
+                     oor:name="Addons" oor:package="org.openoffice.Office">
+  <node oor:name="AddonUI">
+    <node oor:name="OfficeMenuBar">
+      <node oor:name="com.example.officeformatter.Menu" oor:op="replace">
+        <prop oor:name="Title" oor:type="xs:string">
+          <value xml:lang="ru">@menu.extensionTitle.ru@</value>
+          <value xml:lang="en">@menu.extensionTitle.en@</value>
+        </prop>
+        <prop oor:name="Target" oor:type="xs:string">
+          <value>_self</value>
+        </prop>
+        <node oor:name="Submenu">
+
+          <node oor:name="m1" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:FormatDocument</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.FormatDocument.ru@</value>
+              <value xml:lang="en">@menu.FormatDocument.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m2" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>private:separator</value></prop>
+          </node>
+
+          <node oor:name="m3" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:PageSetup</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.PageSetup.ru@</value>
+              <value xml:lang="en">@menu.PageSetup.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m4" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:PageNumbering</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.PageNumbering.ru@</value>
+              <value xml:lang="en">@menu.PageNumbering.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m5" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:BodyText</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.BodyText.ru@</value>
+              <value xml:lang="en">@menu.BodyText.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m6" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:Headings</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.Headings.ru@</value>
+              <value xml:lang="en">@menu.Headings.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m7" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:StructuralHeadings</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.StructuralHeadings.ru@</value>
+              <value xml:lang="en">@menu.StructuralHeadings.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m8" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:Lists</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.Lists.ru@</value>
+              <value xml:lang="en">@menu.Lists.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="m9" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:Sources</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.Sources.ru@</value>
+              <value xml:lang="en">@menu.Sources.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="n1" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:Appendices</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.Appendices.ru@</value>
+              <value xml:lang="en">@menu.Appendices.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="n2" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:Contents</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.Contents.ru@</value>
+              <value xml:lang="en">@menu.Contents.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="n3" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:Figures</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.Figures.ru@</value>
+              <value xml:lang="en">@menu.Figures.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="n4" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:Listings</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.Listings.ru@</value>
+              <value xml:lang="en">@menu.Listings.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+          <node oor:name="n9" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>private:separator</value></prop>
+          </node>
+
+          <node oor:name="n10" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string"><value>vnd.officeformatter.org:Help</value></prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="ru">@menu.Help.ru@</value>
+              <value xml:lang="en">@menu.Help.en@</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+          </node>
+
+        </node>
+      </node>
+    </node>
+  </node>
+</oor:component-data>
